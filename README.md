@@ -1,1 +1,2 @@
-these are the files created while in sip 20206 , generative ai
+activities in sip30031 , generative ai
+
